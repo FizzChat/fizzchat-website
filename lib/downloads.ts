@@ -73,11 +73,11 @@ export const DOWNLOADS: Record<Platform, DownloadInfo> = {
     // （downloads/fizzchat-1.0.0.apk，Cache-Control: public, max-age=31536000,
     // immutable），不指向 fizzchat-latest.apk ——后者会被下次发布覆盖，指向它
     // 的话，用户点开下载链接时若正好撞上新版本发布会拿到错误内容。
-    url: 'https://minio.fizzchat.cc/downloads/fizzchat-2.0.1.apk',
+    url: 'https://minio.fizzchat.cc/downloads/fizzchat-2.0.2.apk',
     filename: 'FizzChat.apk',
-    version: '2.0.1',
-    sizeLabel: '21.1 MB',
-    sha256: 'd99914de53307b9df6cfcad795105462d582c93c6bcc2643568049cedc1f2210',
+    version: '2.0.2',
+    sizeLabel: '23.0 MB',
+    sha256: '209d73be6387497d9b47ae2f17631349b1418bf73c81e8ee564fbf6a8f5567a4',
   },
   ios: {
     platform: 'ios',
