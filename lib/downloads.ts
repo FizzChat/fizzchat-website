@@ -59,10 +59,10 @@ export const DOWNLOADS: Record<Platform, DownloadInfo> = {
     // url 指向版本号那份，不指向会被下次发布覆盖的 latest.yml；
     // 三件套（latest.yml + FizzChat_<版本>.exe + .blockmap）都在更新源 downloads/desktop/ 下。
     // sha256 保持 null：Windows 安装包不要求用户手动核对校验和（见上面字段注释）。
-    url: 'https://minio.fizzchat.cc/downloads/desktop/FizzChat_2.1.0.exe',
-    filename: 'FizzChat_2.1.0.exe',
-    version: '2.1.0',
-    sizeLabel: '115.5 MB',
+    url: 'https://minio.fizzchat.cc/downloads/desktop/FizzChat_2.2.0.exe',
+    filename: 'FizzChat_2.2.0.exe',
+    version: '2.2.0',
+    sizeLabel: '115.6 MB',
     sha256: null,
   },
   android: {
@@ -73,11 +73,11 @@ export const DOWNLOADS: Record<Platform, DownloadInfo> = {
     // （downloads/fizzchat-1.0.0.apk，Cache-Control: public, max-age=31536000,
     // immutable），不指向 fizzchat-latest.apk ——后者会被下次发布覆盖，指向它
     // 的话，用户点开下载链接时若正好撞上新版本发布会拿到错误内容。
-    url: 'https://minio.fizzchat.cc/downloads/fizzchat-2.1.0.apk',
+    url: 'https://minio.fizzchat.cc/downloads/fizzchat-2.2.0.apk',
     filename: 'FizzChat.apk',
-    version: '2.1.0',
-    sizeLabel: '21.2 MB',
-    sha256: '261f44cddb0929c318817419aa066134e5baf4764b25042dccb3c6cda0d1fc39',
+    version: '2.2.0',
+    sizeLabel: '21.3 MB',
+    sha256: '389c93199dbfe1ba14aac273099d0a2b6c016c01e39731e75510d2e6e0304483',
   },
   ios: {
     platform: 'ios',
